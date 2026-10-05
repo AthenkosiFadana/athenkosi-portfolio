@@ -120,6 +120,15 @@ export const projects: Project[] = [
     url: "https://github.com/AthenkosiFadana/SpringAssignment1",
     image: "/thumbs/spring.webp",
   },
+  {
+    name: "WDBC Model Comparison",
+    category: "Data science · Model evaluation",
+    description:
+      "Reproducible head-to-head of logistic regression and a decision tree on the Wisconsin Breast Cancer dataset: 50 shared cross-validation folds, leakage-free preprocessing, automated verification checks, and a full report on what the numbers do and don't mean.",
+    tech: ["Python", "scikit-learn", "pandas", "Cross-validation"],
+    url: "https://github.com/AthenkosiFadana/wdbc-model-comparison",
+    image: "/thumbs/wdbc.webp",
+  },
 ];
 
 export const experience = [
