@@ -160,6 +160,49 @@ export const experience = [
     description:
       "Contract role during NSC marking: controlled and double-checked captured marks against mark sheets, resolving discrepancies before submission.",
   },
+
+  {
+    title: "Digital Entrepreneurial Development Skills",
+    issuer: "FNB App Academy",
+    issued: "Date not specified",
+    file: "App Academy Digital Entrepreneurial Development Skills.pdf",
+  },
+  {
+    title: "Cybersecurity Completion",
+    issuer: "Issuer not specified",
+    issued: "Date not specified",
+    file: "Certificate of Cybersecurity Completion.pdf",
+  },
+  {
+    title: "Implement Information Protection in Microsoft 365",
+    issuer: "Microsoft",
+    issued: "Date not specified",
+    file: "Implement Information Protection in Microsoft 365.pdf",
+  },
+  {
+    title: "Microsoft Azure Administrator",
+    issuer: "Microsoft",
+    issued: "Date not specified",
+    file: "Microsoft Azure Administrator.pdf",
+  },
+  {
+    title: "Microsoft Azure Security Technologies",
+    issuer: "Microsoft",
+    issued: "Date not specified",
+    file: "Microsoft Azure Security Technologies.pdf",
+  },
+  {
+    title: "Microsoft Fabric Analytics Engineer",
+    issuer: "Microsoft",
+    issued: "Date not specified",
+    file: "Microsoft Fabric Analytics Engineer.pdf",
+  },
+  {
+    title: "Secure Azure Services and Workloads with Microsoft Defender for Cloud Regulatory Compliance Controls",
+    issuer: "Microsoft",
+    issued: "Date not specified",
+    file: "Secure Azure services and workloads with Microsoft Defender for Cloud regulatory compliance controls.pdf",
+  },
 ];
 
 export const education = [
